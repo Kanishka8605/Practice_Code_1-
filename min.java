@@ -1,0 +1,14 @@
+import java.util.Scanner;
+
+public class min {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int min=Math.min(a,b);
+         int max=Math.max(a,b);
+        System.out.println("Max=" + max + " Min=" + min);
+
+        sc.close();
+    }
+}
